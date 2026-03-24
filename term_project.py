@@ -5,7 +5,7 @@ class SimpleTaskApp:
     def __init__(self, root):
         self.root = root
         self.root.title("HCI Task Manager")
-        self.root.geometry("400x500")
+        self.root.geometry("1440x1280")
         
         # State Management
         self.is_dark_mode = False
